@@ -1,0 +1,6 @@
+{
+  "name": "CounterVoice",
+  "description": "Voice-first Hinglish café operations PWA with Whisper Flow WS, offline whisper.cpp WASM fallback, live KOT board, UPI split QR, and closing tally.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
